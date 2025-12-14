@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/signup.jsp</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/DTO/PostDTO.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/LogoutServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/CSS/signup.css</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/CSS/profile.css</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/home.jsp</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/DTO/RegisterDTO.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/DB/DBconnector.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/RegisterServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/LikeServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/CreatePostServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/createPost.jsp</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Model/LikeDAO.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Model/LoginAuthenticator.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/DTO/CommentDTO.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/utils/PasswordHasher.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Filter/AuthFilter.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/ProfileServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Model/CommentDAO.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/CSS/home.css</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/profile.jsp</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/Login.jsp</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Model/PostDAO.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/CSS/CreatePost.css</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/CommentServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/index.jsp</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Model/RegisterAuthenticator.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/LoginServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/FeedServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Servlet/FollowServlet.java</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/web/CSS/login.css</file>
+            <file>file:/C:/Users/saran/OneDrive/Documents/NetBeansProjects/InstagramClone/src/java/Model/FollowDAO.java</file>
+        </group>
+    </open-files>
+</project-private>

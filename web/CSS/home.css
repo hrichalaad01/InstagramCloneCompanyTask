@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: #fafafa;
+}
+.navbar {
+    background: #fff;
+    border-bottom: 1px solid #dbdbdb;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #0095f6;
+    font-weight: bold;
+}
+.feed-container {
+    max-width: 600px;
+    margin: 30px auto;
+}
+.post-card {
+    background: #fff;
+    border: 1px solid #dbdbdb;
+    margin-bottom: 25px;
+}
+.post-header {
+    padding: 10px;
+    font-weight: bold;
+}
+.post-image {
+    width: 100%;
+    height: auto;
+}
+.post-body {
+    padding: 10px;
+}
+.caption {
+    font-size: 14px;
+}
+.post-actions {
+    padding: 10px;
+}
+.post-actions a {
+    text-decoration: none;
+    font-size: 18px;
+}
+.comment-form {
+    display: flex;
+    border-top: 1px solid #dbdbdb;
+}
+.comment-form input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+}
+.comment-form button {
+    border: none;
+    background: none;
+    color: #0095f6;
+    font-weight: bold;
+    padding: 10px;
+    cursor: pointer;
+}
+.no-posts {
+    text-align: center;
+    color: #777;
+}
+.comments {
+    padding: 0 10px;
+    font-size: 14px;
+}
+.comments p {
+    margin-bottom: 4px;
+}
+.post-actions span {
+    margin-left: 10px;
+    font-size: 14px;
+    color: #555;
+}
+.post-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 10px 10px;
+}
+.post-actions a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+.like-count {
+    font-size: 14px;
+    color: #555;
+}
